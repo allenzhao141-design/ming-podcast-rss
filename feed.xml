@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>明哥 &amp; 晓晓 · AI 实操对谈</title>
+    <link>https://allenzhao141-design.github.io/ming-podcast-rss</link>
+    <atom:link href="https://allenzhao141-design.github.io/ming-podcast-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-cn</language>
+    <description>说人话、讲真坑、普通人能直接照抄的 AI 提效与副业实战。</description>
+    <lastBuildDate>Mon, 14 Dec 2026 13:52:39 +0000</lastBuildDate>
+    <itunes:author>明哥 &amp; 晓晓</itunes:author>
+    <itunes:summary>说人话、讲真坑、普通人能直接照抄的 AI 提效与副业实战。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>明哥 &amp; 晓晓</itunes:name>
+      <itunes:email>podcast@ming-ai.local</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://allenzhao141-design.github.io/ming-podcast-rss/covers/ep_20261214_e46cb7d0.png"/>
+    <itunes:category text="Technology"/>
+    <item>
+      <title>不露脸用AI做副业，真能月入3.5万？</title>
+      <description>本期拆解海外不露脸频道真实成本、封号踩坑与普通人可复制的 AI 提效闭环。</description>
+      <itunes:summary>本期拆解海外不露脸频道真实成本、封号踩坑与普通人可复制的 AI 提效闭环。</itunes:summary>
+      <guid isPermaLink="false">ep_20261214_e46cb7d0</guid>
+      <pubDate>Mon, 14 Dec 2026 13:52:39 +0000</pubDate>
+      <enclosure url="https://allenzhao141-design.github.io/ming-podcast-rss/episodes/ep_20261214_e46cb7d0.mp3" length="5991981" type="audio/mpeg"/>
+      <itunes:duration>00:06:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://allenzhao141-design.github.io/ming-podcast-rss/covers/ep_20261214_e46cb7d0.png"/>
+    </item>
+  </channel>
+</rss>
