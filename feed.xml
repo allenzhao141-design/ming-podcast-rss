@@ -8,7 +8,7 @@
     <atom:link href="https://allenzhao141-design.github.io/ming-podcast-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <language>zh-cn</language>
     <description>说人话、讲真坑、普通人能直接照抄的 AI 提效与副业实战。</description>
-    <lastBuildDate>Fri, 18 Dec 2026 14:35:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:00:08 +0000</lastBuildDate>
     <itunes:author>明哥 &amp; 晓晓</itunes:author>
     <itunes:summary>说人话、讲真坑、普通人能直接照抄的 AI 提效与副业实战。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -16,8 +16,103 @@
       <itunes:name>明哥 &amp; 晓晓</itunes:name>
       <itunes:email>allenzhao141@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://allenzhao141-design.github.io/ming-podcast-rss/covers/ep_20261218_85568300.png"/>
+    <itunes:image href="https://allenzhao141-design.github.io/ming-podcast-rss/covers/ep_20261226_2b163978.png"/>
     <itunes:category text="Technology"/>
+    <item>
+      <title>谷歌AlphaFold如何加速找新药</title>
+      <description># 谷歌AlphaFold新突破：新药实验少测2/3，罕见病有救
+
+家里有人查出癌症或罕见病，最煎熬的往往是等新药上市，一等就是好几年。最近谷歌AlphaFold再传新突破，靠AI预测蛋白质结构来加速药物研发，直接把实验室的排查工作量砍掉了近三分之二。
+
+## 以前找药像蒙眼配钥匙，现在直接看清锁芯
+
+医疗科普频道 My AI Doctor 在视频《Cancer and Alzheimer's Treatments Just Got Faster—Here's Why》中打了个比方：大多数药物就像一把钥匙，必须严丝合缝插进体内蛋白质这把“锁”里才能起效。在AlphaFold出现前，科学家根本看不清锁的立体形状，只能靠漫长试错去硬配钥匙。
+
+科普频道 Veritasium 在视频《AlphaFold - The Most Useful Thing AI Has Ever Done》中算过一笔账：过去六十年里，全球科学家靠传统实验，一共只测出约15万种蛋白质结构。测一个结构往往要花数万美元，有时甚至耗掉一名博士生整个读博周期。
+
+2020年，AlphaFold 2 在国际蛋白质结构预测竞赛中突破了90分的黄金标准线。随后谷歌公开了超过 **2亿种蛋白质结构**，几乎覆盖自然界已知全部蛋白质。谷歌2025年健康大会视频《AI Transforming Health: AlphaFold and Beyond | The Check Up with Google ‘25》提到，全球已有超过250万名研究者在190多个国家和地区免费使用它。
+
+
+
+## 这次新突破，摸清了细胞里的“控制开关”
+
+看清单个蛋白质只是第一步，很多癌症和疑难杂症的根源，在于细胞内部成千上万个蛋白互相发号施令出了故障。科技博主在视频《Google’s New AlphaFold Breakthrough Is INSANE…》中拆解了谷歌的最新动作：继2024年5月推出能预测药物与蛋白结合的 AlphaFold 3 后，谷歌又把矛头对准了细胞里的“分子开关”。
+
+这些开关控制着细胞何时生长、分裂以及如何修复受损的遗传物质。但谷歌在公布数据时透露了一个惊人的现实：在超过 **95%的已知开关位点** 上，科学界至今不知道究竟是哪种酶在按动开关，就像看着屋里灯一闪一闪，却找不到谁在按开关。
+
+谷歌这次放出了涵盖人类等6个物种、超过1.5亿条调控关系预测，实测精度直接刷新了上限。同样在372种人类候选酶里找“幕后控制者”，传统顶尖实验方法平均要在前33名里大海捞针，而新模型直接把范围缩到前12名，相当于把 **实验室物理测试量砍掉近三分之二**，模型最自信的预测更是直接命中前5名。
+
+更让人意外的是它的跨物种推理能力：新模型只用人类和小鼠数据训练，却在演化上相隔超过10亿年的裂殖酵母测试中，从109个候选里把正确答案排进前4名。它还顺手预测出11个科学界从未发现过的新位点，随后合作实验室在活细胞里关掉对应开关，几分钟内就验证了这11处变化真实存在。
+
+
+
+## 从“盲人摸象”到精准设计，普通人能盼来什么
+
+对普通家庭来说，研发门槛降下来，最先受益的是过去“没人愿意做”的罕见病和难治病。频道 3 New Notifications 在《AI Drug Design: Curing Rare Diseases With Machine Learning》中指出，传统新药动辄耗时数年、耗资数百万美元，很多罕见病根本算不过账，而AI现在能从老药库里重新配对，帮旧药找新用途，省下大把时间和经费。
+
+真实案例也已经在发生。频道 Unknown Earth 在《The AI Race That Could Cure Millions Before They Get Sick | Unknown Earth》中提到，2020年一家AI制药公司针对器官纤维化设计新分子，仅用 **46天就造出候选化合物**，不仅能准确结合目标蛋白，在动物实验中也表现良好。
+
+谷歌在《AI Transforming Health: AlphaFold and Beyond | The Check Up with Google ‘25》中还展示了新的开源药物模型：训练数据里原本没有把某个基因和某种药物与卵巢癌关联起来，结果模型自己推演出了这层关系，后续医学研究也证实该药物确实对卵巢癌有活性。
+
+## 别急着欢呼，距离真正吃上药还有三道关
+
+不过，算得准不等于明天就能买到药。科技博主在《Google’s New AlphaFold Breakthrough Is INSANE…》中也提醒，虽然谷歌正一步步拼出“虚拟细胞”的拼图，但电脑仿真和真实人体之间永远存在差异，距离在电脑里完成全部试药还有很长的路。
+
+Unknown Earth 在视频里同样点出了现实卡点：算法可能会继承训练数据的偏见，漏掉部分化学空间；更关键的是，深度学习模型往往像个“黑箱”，拿不出清晰可追溯的因果解释，想通过严格的药品监管安全审核并不容易。说到底，AI把找候选分子的阶段从几年压到了几周，但后面的动物实验和人体临床试验，一步都省不了。
+
+如果未来技术成熟到能先模拟你的细胞再精准配药，你最希望科学家先攻克哪种让人头疼的疾病？欢迎在评论区聊聊。
+
+觉得这篇拆解有收获的话，点个关注，后续带你持续跟踪真正能落地的AI前沿进展。</description>
+      <itunes:summary># 谷歌AlphaFold新突破：新药实验少测2/3，罕见病有救
+
+家里有人查出癌症或罕见病，最煎熬的往往是等新药上市，一等就是好几年。最近谷歌AlphaFold再传新突破，靠AI预测蛋白质结构来加速药物研发，直接把实验室的排查工作量砍掉了近三分之二。
+
+## 以前找药像蒙眼配钥匙，现在直接看清锁芯
+
+医疗科普频道 My AI Doctor 在视频《Cancer and Alzheimer's Treatments Just Got Faster—Here's Why》中打了个比方：大多数药物就像一把钥匙，必须严丝合缝插进体内蛋白质这把“锁”里才能起效。在AlphaFold出现前，科学家根本看不清锁的立体形状，只能靠漫长试错去硬配钥匙。
+
+科普频道 Veritasium 在视频《AlphaFold - The Most Useful Thing AI Has Ever Done》中算过一笔账：过去六十年里，全球科学家靠传统实验，一共只测出约15万种蛋白质结构。测一个结构往往要花数万美元，有时甚至耗掉一名博士生整个读博周期。
+
+2020年，AlphaFold 2 在国际蛋白质结构预测竞赛中突破了90分的黄金标准线。随后谷歌公开了超过 **2亿种蛋白质结构**，几乎覆盖自然界已知全部蛋白质。谷歌2025年健康大会视频《AI Transforming Health: AlphaFold and Beyond | The Check Up with Google ‘25》提到，全球已有超过250万名研究者在190多个国家和地区免费使用它。
+
+
+
+## 这次新突破，摸清了细胞里的“控制开关”
+
+看清单个蛋白质只是第一步，很多癌症和疑难杂症的根源，在于细胞内部成千上万个蛋白互相发号施令出了故障。科技博主在视频《Google’s New AlphaFold Breakthrough Is INSANE…》中拆解了谷歌的最新动作：继2024年5月推出能预测药物与蛋白结合的 AlphaFold 3 后，谷歌又把矛头对准了细胞里的“分子开关”。
+
+这些开关控制着细胞何时生长、分裂以及如何修复受损的遗传物质。但谷歌在公布数据时透露了一个惊人的现实：在超过 **95%的已知开关位点** 上，科学界至今不知道究竟是哪种酶在按动开关，就像看着屋里灯一闪一闪，却找不到谁在按开关。
+
+谷歌这次放出了涵盖人类等6个物种、超过1.5亿条调控关系预测，实测精度直接刷新了上限。同样在372种人类候选酶里找“幕后控制者”，传统顶尖实验方法平均要在前33名里大海捞针，而新模型直接把范围缩到前12名，相当于把 **实验室物理测试量砍掉近三分之二**，模型最自信的预测更是直接命中前5名。
+
+更让人意外的是它的跨物种推理能力：新模型只用人类和小鼠数据训练，却在演化上相隔超过10亿年的裂殖酵母测试中，从109个候选里把正确答案排进前4名。它还顺手预测出11个科学界从未发现过的新位点，随后合作实验室在活细胞里关掉对应开关，几分钟内就验证了这11处变化真实存在。
+
+
+
+## 从“盲人摸象”到精准设计，普通人能盼来什么
+
+对普通家庭来说，研发门槛降下来，最先受益的是过去“没人愿意做”的罕见病和难治病。频道 3 New Notifications 在《AI Drug Design: Curing Rare Diseases With Machine Learning》中指出，传统新药动辄耗时数年、耗资数百万美元，很多罕见病根本算不过账，而AI现在能从老药库里重新配对，帮旧药找新用途，省下大把时间和经费。
+
+真实案例也已经在发生。频道 Unknown Earth 在《The AI Race That Could Cure Millions Before They Get Sick | Unknown Earth》中提到，2020年一家AI制药公司针对器官纤维化设计新分子，仅用 **46天就造出候选化合物**，不仅能准确结合目标蛋白，在动物实验中也表现良好。
+
+谷歌在《AI Transforming Health: AlphaFold and Beyond | The Check Up with Google ‘25》中还展示了新的开源药物模型：训练数据里原本没有把某个基因和某种药物与卵巢癌关联起来，结果模型自己推演出了这层关系，后续医学研究也证实该药物确实对卵巢癌有活性。
+
+## 别急着欢呼，距离真正吃上药还有三道关
+
+不过，算得准不等于明天就能买到药。科技博主在《Google’s New AlphaFold Breakthrough Is INSANE…》中也提醒，虽然谷歌正一步步拼出“虚拟细胞”的拼图，但电脑仿真和真实人体之间永远存在差异，距离在电脑里完成全部试药还有很长的路。
+
+Unknown Earth 在视频里同样点出了现实卡点：算法可能会继承训练数据的偏见，漏掉部分化学空间；更关键的是，深度学习模型往往像个“黑箱”，拿不出清晰可追溯的因果解释，想通过严格的药品监管安全审核并不容易。说到底，AI把找候选分子的阶段从几年压到了几周，但后面的动物实验和人体临床试验，一步都省不了。
+
+如果未来技术成熟到能先模拟你的细胞再精准配药，你最希望科学家先攻克哪种让人头疼的疾病？欢迎在评论区聊聊。
+
+觉得这篇拆解有收获的话，点个关注，后续带你持续跟踪真正能落地的AI前沿进展。</itunes:summary>
+      <guid isPermaLink="false">ep_20261226_2b163978</guid>
+      <pubDate>Sat, 26 Dec 2026 02:00:08 +0000</pubDate>
+      <enclosure url="https://allenzhao141-design.github.io/ming-podcast-rss/episodes/ep_20261226_2b163978.mp3" length="5350317" type="audio/mpeg"/>
+      <itunes:duration>00:05:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://allenzhao141-design.github.io/ming-podcast-rss/covers/ep_20261226_2b163978.png"/>
+    </item>
     <item>
       <title>AI数学突破：4年课题3周搞定的秘密</title>
       <description># 用Claude做科研，4年课题3周干完！数学界震动
